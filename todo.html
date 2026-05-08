@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungle Todo App</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-hidden">
+
+    <!-- Animated Leaves -->
+    <div class="leaves">
+        <span>🍃</span>
+        <span>🌿</span>
+        <span>🍀</span>
+        <span>🌱</span>
+        <span>🍃</span>
+        <span>🌿</span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="flex items-center justify-center min-h-screen">
+
+        <div class="todo-box backdrop-blur-lg bg-white/20 border border-white/30 shadow-2xl rounded-3xl p-8 w-[420px]">
+
+            <h1 class="text-5xl font-extrabold text-center text-white mb-8 drop-shadow-lg">
+                🌴 Jungle Todo List 
+            </h1>
+
+            <!-- Input Section -->
+            <div class="flex gap-3">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your jungle mission..."
+                    class="flex-1 px-4 py-3 rounded-xl outline-none border-2 border-green-300 focus:border-green-500 focus:ring-4 focus:ring-green-300 transition-all duration-300"
+                >
+
+                <button
+                    id="addBtn"
+                    class="bg-green-500 hover:bg-green-700 hover:scale-105 transition-all duration-300 text-white px-5 py-3 rounded-xl font-bold shadow-lg"
+                >
+                    Add
+                </button>
+
+            </div>
+
+            <!-- Todo List -->
+            <ul id="taskList" class="mt-6 space-y-4"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
